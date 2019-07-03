@@ -1,10 +1,10 @@
 ## LOCAL PATRIOTNODE SETUP GUIDE
 
 
-**Static public IP and open Firewall ports are essential to run patriotnode!**
+**Static public IP and open Firewall ports are essential to run a Patriotnode!**
 
 
-Run the TrumpCoin wallet and let it fully sync. 
+**Run the TrumpCoin wallet and let it fully sync.** 
 
 Go to Tools -> Debug Console.
 
@@ -25,7 +25,7 @@ Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then pa
 `externalip=(yourpublicIP)`
 
 
-Now save and close the file.
+**Now save and close the file.**
 
 In the Console Debug window enter `patriotnode outputs` these are your PATRIOTNODE OUTPUT txhash and outputidx.
 
@@ -33,12 +33,12 @@ Go to Tools -> Open Patriotnode Configuration File. Open the file in Notepad. Th
 
 `patriotnodename yourpublicip:15110 yourprivatekeygeneratedearlier txhash outputidx` and replace patriotname, yourpublicip, yourprivatekeygeneratedearlier, txhash and outputidx.
 
-It should look like:
+**It should look like:**
 
 `PN 40.214.115.106:15110 88TqnWpr53JfkxubvZtQZNkFVWpZ5KHewHNtXzQNwh1pzMpt84t 31e9733f33cc1e370957a6845bf013bd016c896907a9d6f7b97ee32c072ca182 0` . 
 
 
-Now save and close the file.
+**Now save and close the file.**
 
 Restart wallet.
 
