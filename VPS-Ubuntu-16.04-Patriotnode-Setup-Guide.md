@@ -1,19 +1,19 @@
 **Introduction**
 
-This guide is for a single patriotnode, on a Ubuntu 16.04 64bit server (VPS) and will be controlled from the wallet on your local computer (Control wallet). The wallet on the the VPS will be referred to as the Remote wallet.
+This guide is for a single Patriotnode, on a **Ubuntu 16.04 64bit** server (VPS) and will be controlled from the wallet on your local computer (Control wallet). The wallet on the VPS will be referred to as the Remote wallet.
 
 You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
     1. 5000 TRUMP
-    2. A main computer (Your everyday computer) – This will run the control wallet, hold your collateral 5000 TRUMP and can be turned on and off without affecting the patriotnode.
+    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collateral 5000 TRUMP and can be turned on and off without affecting the Patriotnode.
     3. Patriotnode Server (VPS – The computer that will be on 24/7)
     4. A unique IP address for your VPS / Remote wallet
 
-(For security reasons, you’re are going to need a different IP for each patriotnode you plan to host)
+(For security reasons, you’re are going to need a different IP for each Patriotnode you plan to host)
 
-The basic reasoning for these requirements is that, you get to keep your TRUMP in your local wallet and host your patriotnode remotely, securely.
+The basic reasoning for these requirements is that you get to keep your TRUMP in your local wallet and host your Patriotnode remotely, securely.
 
 
 **Configuration**
@@ -25,13 +25,13 @@ The basic reasoning for these requirements is that, you get to keep your TRUMP i
 
 `getaccountaddress chooseAnyNameForYourPatriotnode`
 
-3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will autopopulate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
-– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you, if you send 5000 TRUMP to an incorrect address.
+3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
+– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you if you send 5000 TRUMP to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
 `patriotnode outputs` (This gets the proof of transaction of sending 5000 TRUMP)
 
-5) Still on the main computer, open patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
+5) Still on the main computer, open Patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
 
  <Name of Patriotnode(Use the name you entered earlier for simplicity)> <Unique IP address>:15110 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
 
@@ -72,7 +72,7 @@ Ctrl+o, enter and Ctrl+x
  
 
 
-**Start your patriotnode**
+**Start your Patriotnode**
 
 9) Now, you need to finally start these things in this order
 – Start the daemon client in the VPS:
@@ -88,7 +88,7 @@ The following should appear:
 “Successfully started patriotnode”,
 
 
-– Back in the VPS (remote wallet) and check patriotnode status
+– Back in the VPS (remote wallet) and check Patriotnode status
 
 `./TrumpCoin/./trumpcoin-cli patriotnode status`
 
@@ -103,4 +103,4 @@ You should see something like:
     “message” : “Patriotnode successfully started”
     }
 
-Congratulations! You have successfully created your patriotnode!
+Congratulations! You have successfully created your Patriotnode!
