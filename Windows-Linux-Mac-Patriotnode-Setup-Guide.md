@@ -19,10 +19,13 @@ In the Console Debug window enter `patriotnode genkey` - this is your PATRIOTNOD
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad. Then paste in the following lines.
 
 `patriotnode=1`
-
 `patriotnodeprivkey=(PATRIOTNODE PRIVKEY)`
-
 `externalip=(yourpublicIP)`
+`server=1`
+`rpcuser=(yourrandomusername)`
+`rpcpassword=(yourrandompassword)`
+`rpcallowip=127.0.0.1`
+`patriotnodeaddr=127.0.0.1:15110`
 
 
 **Now save and close the file.**
