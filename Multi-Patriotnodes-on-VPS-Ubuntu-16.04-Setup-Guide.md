@@ -34,7 +34,9 @@ You can use same address for many Patriotnodes, but better create new address fo
  <Name of Patriotnode(Use the name you entered earlier for simplicity)> <Unique IP address>:15110 <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
 
 Example: `PN1 31.14.135.27:15110 112WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh aaf4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1`
+
 `PN2 31.14.135.27:15110 222WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh bbf4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018712777 0`
+
 `PN3 31.14.135.27:15110 332WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh ccf4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018711555 1`
 
 Substitute it with your own values and without the “<>”s
