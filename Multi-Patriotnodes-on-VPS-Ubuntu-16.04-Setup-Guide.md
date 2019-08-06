@@ -98,7 +98,7 @@ When wallet is fully synced:
 
 `./trumpcoin-cli -datadir=./ stop`
 
-`rm debug.log wallet.dat``
+`rm debug.log wallet.dat`
 
 10) Make copy of 1st Patriotnode directory. Copy that directory many times you need, just change number of directory (for example trump2, trump3, etc.)
 
