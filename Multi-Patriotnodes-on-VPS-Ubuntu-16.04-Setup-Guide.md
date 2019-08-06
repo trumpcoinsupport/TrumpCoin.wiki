@@ -114,7 +114,8 @@ Then start it:
 
 13) Start Patriotnodes in local wallet.
  
-Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start alias"
+Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start alias" (collateral transactions have to have minimum 15 confirmations to start Patriotnodes).
+
 
 The following should appear:
 “Alias: <yourpatriotnodename>“ 
