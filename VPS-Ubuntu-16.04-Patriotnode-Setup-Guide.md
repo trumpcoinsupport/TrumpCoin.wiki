@@ -11,7 +11,6 @@ First the basic requirements:
     3. Patriotnode Server (VPS – The computer that will be on 24/7)
     4. A unique IP address for your VPS / Remote wallet
 
-(For security reasons, you’re are going to need a different IP for each Patriotnode you plan to host)
 
 The basic reasoning for these requirements is that you get to keep your TRUMP in your local wallet and host your Patriotnode remotely, securely.
 
