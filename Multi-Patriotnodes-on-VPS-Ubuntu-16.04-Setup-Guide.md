@@ -72,7 +72,9 @@ Configuration Cont.
 * bind=YOURVPSIP
 * listen=0
 
-Make sure to replace rpcuser, rpcpassword with your own. Change rpcport to different for each next patriotnode, for example 10002 for 2nd patriotnode. Use different patriotnodeprivkey for each patriotnode, same as used in local Patriotnode Configuration File. Change patriotnodeaddr and bind to your VPS IP.
+Make sure to replace rpcuser, rpcpassword with your own. Change patriotnodeaddr and bind to your VPS IP.
+Change rpcport to different for each next patriotnode, for example 10002 for 2nd patriotnode (do it later when editing config file for 2nd and another Patriotnode). 
+Use different patriotnodeprivkey for each patriotnode, same as used in local Patriotnode Configuration File (one patriotnodeprivkey for each config file in VPS).
 
 8) to exit the editor press 
 Ctrl+o, enter and Ctrl+x
