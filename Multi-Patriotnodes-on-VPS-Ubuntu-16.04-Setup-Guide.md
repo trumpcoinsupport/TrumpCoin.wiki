@@ -82,13 +82,13 @@ Change rpcport to different for each next patriotnode, for example 10002 for 2nd
 
 Use different patriotnodeprivkey for each patriotnode, same as used in local Patriotnode Configuration File (one patriotnodeprivkey for each config file in VPS).
 
-8) to exit the editor press 
+to exit the editor press 
 Ctrl+o, enter and Ctrl+x
  
 
-**Start first Patriotnode**
+8) **Start first Patriotnode**
 
-9) Now, you need to start first patriotnode, let it sync to copy all files to 2nd Patriotnode directory to avoid fresh syncing of 2nd and another Patriotnode.
+ Now, you need to start first patriotnode, let it sync to copy all files to 2nd Patriotnode directory to avoid fresh syncing of 2nd and another Patriotnode.
  
 `cd ~/trump1 && ./trumpcoind -datadir=./`
 
@@ -102,15 +102,15 @@ When wallet is fully synced:
 
 `rm debug.log wallet.dat`
 
-10) Make copy of 1st Patriotnode directory. Copy that directory many times you need, just change number of directory (for example trump2, trump3, etc.)
+9) Make copy of 1st Patriotnode directory. Copy that directory many times you need, just change number of directory (for example trump2, trump3, etc.)
 
 `cd && cp -r trump1 trump2`
 
-11) Start 1st Patriotnode wallet again
+10) Start 1st Patriotnode wallet again
 
 `cd ~/trump1 && ./trumpcoind -datadir=./`
 
-12) Start 2nd and another Patriotnode wallet
+11) Start 2nd and another Patriotnode wallet
 
 First you have to edit 2nd and another config files with different rpcport and patriotnodeprivkey:
 
@@ -120,7 +120,7 @@ Then start it:
 
 `./trumpcoind -datadir=./`
 
-13) Start Patriotnodes in local wallet.
+12) Start Patriotnodes in local wallet.
  
 Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start alias" (collateral transactions have to have minimum 15 confirmations to start Patriotnodes).
 
