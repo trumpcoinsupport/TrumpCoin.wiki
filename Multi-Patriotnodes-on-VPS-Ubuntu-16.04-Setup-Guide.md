@@ -26,7 +26,7 @@ The basic reasoning for these requirements is that you get to keep your TRUMP in
 
 You can use same address for many Patriotnodes, but better create new address for each Patriotnode.
 
-3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
+3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
 
 4) Still in the control wallet, enter the command into the console:
 `patriotnode outputs` (This gets the proof of transaction of sending 5000 TRUMP)
