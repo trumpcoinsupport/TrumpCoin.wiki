@@ -50,7 +50,7 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential libtool bsdmainutils autotools-dev autoconf pkg-config automake python3 libssl-dev libgmp-dev libzmq3-dev libevent-dev libboost-all-dev software-properties-common -y && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-dev -y`
 
-    `wget https://github.com/trumpcoinsupport/TrumpCoin/releases/download/4.0.1.1/TrumpCoin.Ubuntu18.04.zip && unzip TrumpCoin.Ubuntu18.04.zip && mkdir trump1 && cp ./TrumpCoin/trumpcoind ./trump1 && cp ./TrumpCoin/trumpcoin-cli ./trump1 && cd trump1 && wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.bootstrap.zip && unzip TrumpCoin.bootstrap.zip && rm TrumpCoin.bootstrap.zip && cd`
+    `wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.Ubuntu18.04.zip && unzip TrumpCoin.Ubuntu18.04.zip && mkdir trump1 && cp ./TrumpCoin/trumpcoind ./trump1 && cp ./TrumpCoin/trumpcoin-cli ./trump1 && cd trump1 && wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.bootstrap.zip && unzip TrumpCoin.bootstrap.zip && rm TrumpCoin.bootstrap.zip && cd`
 
  
 Configuration Cont.
