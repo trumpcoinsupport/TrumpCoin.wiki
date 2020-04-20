@@ -91,7 +91,7 @@ The following should appear:
 
 – Back in the VPS (remote wallet) and check Patriotnode status
 
-`./TrumpCoin/./trumpcoin-cli patriotnode status`
+`cd ~/TrumpCoin && ./trumpcoin-cli patriotnode status`
 
 You should see something like:
 
