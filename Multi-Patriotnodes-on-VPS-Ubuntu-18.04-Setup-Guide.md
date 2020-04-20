@@ -132,7 +132,7 @@ The following should appear:
 
 – Back in the VPS (remote wallet) and check Patriotnode status (change trump1 to trump2 and another wallet directory for status of each Patriotnode)
 
-`~/trump1/./trumpcoin-cli -datadir=./ patriotnode status`
+`cd ~/trump1 && ./trumpcoin-cli -datadir=./ patriotnode status`
 
 You should see something like:
 
