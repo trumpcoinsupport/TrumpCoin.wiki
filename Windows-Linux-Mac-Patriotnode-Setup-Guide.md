@@ -23,15 +23,15 @@ Then paste in the following lines.
 
 `patriotnode=1`
 
-`patriotnodeprivkey=(PATRIOTNODE PRIVKEY)`
+`patriotnodeprivkey=PATRIOTNODE PRIVKEY`
 
-`externalip=(yourpublicIP)`
+`externalip=yourpublicIP`
 
 `server=1`
 
-`rpcuser=(yourrandomusername)`
+`rpcuser=yourrandomusername`
 
-`rpcpassword=(yourrandompassword)`
+`rpcpassword=yourrandompassword`
 
 `rpcallowip=127.0.0.1`
 
