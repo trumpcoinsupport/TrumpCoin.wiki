@@ -67,7 +67,6 @@ Configuration Cont.
 * rpcallowip=127.0.0.1
 * server=1
 * daemon=1
-* logtimestamps=1
 * maxconnections=256
 * patriotnode=1
 * rpcport=10001
