@@ -10,7 +10,7 @@ First the basic requirements:
     2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 5000 TRUMP and can be turned on and off without affecting the Patriotnodes.
     3. Server (VPS – The computer that will be on 24/7).
     4. A unique IP address for your VPS / Remote wallets.
-    5. VPS server needs 250 MB RAM memory for each Patriotnode.
+    5. VPS server needs 450 MB RAM memory for each Patriotnode.
 
 The basic reasoning for these requirements is that you get to keep your TRUMP in your local wallet and host your Patriotnodes remotely, securely.
 
