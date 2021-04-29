@@ -34,7 +34,7 @@ The basic reasoning for these requirements is that you get to keep your TRUMP in
 
  <Name of Patriotnode(Use the name you entered earlier for simplicity)> <Patriotnode IP address and port ":15110"> <The result of Step 1> <Result of Step 4> <The number after the long line in Step 4>
 
-Example: `MN1 31.14.135.27:15110 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1`
+Example: `PN1 31.14.135.27:15110 892WPpkqbr7sr6Si4fdsfssjjapuFzAXwETCrpPJubnrmU6aKzh c8f4965ea57a68d0e6dd384324dfd28cfbe0c801015b973e7331db8ce018716999 1`
 
 Substitute it with your own values and without the “<>”s
 
