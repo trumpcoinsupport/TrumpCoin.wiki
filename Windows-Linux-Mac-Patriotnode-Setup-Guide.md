@@ -17,7 +17,7 @@ Send 5000 TRUMP exactly to this address. No more, no less.
 In the Console Debug window enter `patriotnode genkey` - this is your PATRIOTNODE PRIVKEY.
 
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad or similar application.
-(for Windows configuration file is located in C:\Users\Username\AppData\Roaming\TrumpCoin, for Linux in ~/.trumpcoin, for Mac in Library/Application Support/TrumpCoin)
+(for Windows configuration file is located in C:\Users\Username\AppData\Roaming\TrumpCoin, for Linux in ~/.trumpcoin, for Mac in /Users/YOURUSERNAME/Library/Application Support/TrumpCoin)
 
 Then paste in the following lines. 
 
