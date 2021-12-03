@@ -72,7 +72,6 @@ Configuration Cont.
 * rpcport=10001
 * patriotnodeprivkey=Result of Step 1
 * patriotnodeaddr=YOURVPSIP:15110
-* bind=YOURVPSIP
 * listen=0
 
 Make sure to replace rpcuser, rpcpassword with your own. Change patriotnodeaddr and bind to your VPS IP.
