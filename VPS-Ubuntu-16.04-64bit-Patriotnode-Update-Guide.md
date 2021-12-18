@@ -1,0 +1,1 @@
+sudo add-apt-repository ppa:pivx/pivx -y && sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libboost-all-dev libnatpmp-dev libevent-dev libzmq3-dev -y
