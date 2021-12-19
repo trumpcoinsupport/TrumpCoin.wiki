@@ -8,13 +8,13 @@
 
 Go to Tools -> Debug Console.
 
-In the Console window enter `getaccountaddress PN` and copy the result.
+In the Console window enter `getnewaddress PN` and copy the result.
 
 This is your PATRIOTNODE DEPOSIT ADDRESS, where you will deposit 5000 coins to create a patriotnode.
 
 Send 5000 TRUMP exactly to this address. No more, no less.
 
-In the Console Debug window enter `patriotnode genkey` - this is your PATRIOTNODE PRIVKEY.
+In the Console Debug window enter `createpatriotnodekey` - this is your PATRIOTNODE PRIVKEY.
 
 Go to Tools -> Open Wallet Configuration File. Open the file in Notepad or similar application.
 (for Windows configuration file is located in C:\Users\Username\AppData\Roaming\TrumpCoin, for Linux in ~/.trumpcoin, for Mac in /Users/YOURUSERNAME/Library/Application Support/TrumpCoin)
@@ -40,7 +40,7 @@ Then paste in the following lines.
 
 **Now save and close the file.**
 
-In the Console Debug window enter `patriotnode outputs` these are your PATRIOTNODE OUTPUT txhash and outputidx.
+In the Console Debug window enter `getpatriotnodeoutputs` these are your PATRIOTNODE OUTPUT txhash and outputidx.
 
 Go to Tools -> Open Patriotnode Configuration File. Open the file in Notepad. Then paste:
 
