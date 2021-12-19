@@ -18,18 +18,18 @@ The basic reasoning for these requirements is that you get to keep your TRUMP in
 **Configuration**
 
 1) Using the control wallet, enter the debug console (Tools > Debug console) and type the following command:
-`patriotnode genkey`. You need one Patriotnode private key for each Patriotnode (This will be the patriotnode’s privkey. We’ll use this later.).
+`createpatriotnodekey`. You need one Patriotnode private key for each Patriotnode (This will be the patriotnode’s privkey. We’ll use this later.).
 
 2) Using the control wallet still, enter the following command: 
 
-`getaccountaddress chooseAnyNameForYourPatriotnode`
+`getnewaddress chooseAnyNameForYourPatriotnode`
 
 You can use same address for many Patriotnodes, but better create new address for each Patriotnode.
 
 3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
 
 4) Still in the control wallet, enter the command into the console:
-`patriotnode outputs` (This gets the proof of transaction of sending 5000 TRUMP)
+`getpatriotnodeoutputs` (This gets the proof of transaction of sending 5000 TRUMP)
 
 5) Still on the main computer, open Patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
 
@@ -67,7 +67,6 @@ Configuration Cont.
 * rpcallowip=127.0.0.1
 * server=1
 * daemon=1
-* maxconnections=80
 * patriotnode=1
 * rpcport=10001
 * patriotnodeprivkey=Result of Step 1
@@ -120,7 +119,7 @@ Then start it:
 
 12) Start Patriotnodes in local wallet.
  
-Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start alias" (collateral transactions have to have minimum 15 confirmations to start Patriotnodes).
+Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start Inactive" (collateral transactions have to have minimum 15 confirmations to start Patriotnodes).
 
 
 The following should appear:
