@@ -18,17 +18,17 @@ The basic reasoning for these requirements is that you get to keep your TRUMP in
 **Configuration**
 
 1) Using the control wallet, enter the debug console (Tools > Debug console) and type the following command:
-`patriotnode genkey` (This will be the patriotnode’s privkey. We’ll use this later…)
+`createpatriotnodekey` (This will be the patriotnode’s privkey. We’ll use this later…)
 
 2) Using the control wallet still, enter the following command: 
 
-`getaccountaddress chooseAnyNameForYourPatriotnode`
+`getnewaddress chooseAnyNameForYourPatriotnode`
 
 3) Still in the control wallet, send 5000 TRUMP to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 TRUMP; No less, no more.)
 – Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you if you send 5000 TRUMP to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
-`patriotnode outputs` (This gets the proof of transaction of sending 5000 TRUMP)
+`getpatriotnodeoutputs` (This gets the proof of transaction of sending 5000 TRUMP)
 
 5) Still on the main computer, open Patriotnode configuration file by Tools > Open Patriotnode Configuration File and add the following line to it:
 
@@ -61,7 +61,6 @@ Configuration Cont.
     rpcallowip=127.0.0.1
     server=1
     daemon=1
-    maxconnections=50
     patriotnode=1
     patriotnodeprivkey=Result of Step 1
 
@@ -81,7 +80,7 @@ Ctrl+o, enter and Ctrl+x
 
 
  
-Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start alias"
+Now, restart Control wallet (local wallet), go to Patriotnode tab, select patriotnode and press "Start Inactive"
 
 The following should appear:
 “Alias: <yourpatriotnodename>“ 
