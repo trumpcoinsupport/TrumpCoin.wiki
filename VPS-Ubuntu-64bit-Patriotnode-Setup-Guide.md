@@ -63,6 +63,7 @@ Configuration Cont.
     daemon=1
     patriotnode=1
     patriotnodeprivkey=Result of Step 1
+    patriotnodeaddr=YOURVPSIP:15110
 
 Make sure to replace rpcuser and rpcpassword with your own.
 
