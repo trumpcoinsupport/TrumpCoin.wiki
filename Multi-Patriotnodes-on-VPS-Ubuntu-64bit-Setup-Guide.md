@@ -50,7 +50,7 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential -y`
 
-    `wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.Linux.zip && unzip TrumpCoin.Linux.zip && mkdir trump1 && cp ./TrumpCoin/trumpcoind ./trump1 && cp ./TrumpCoin/trumpcoin-cli ./trump1 && cd trump1 && wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.bootstrap.zip && unzip TrumpCoin.bootstrap.zip && rm TrumpCoin.bootstrap.zip && cd`
+    `wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.Linux.zip && unzip TrumpCoin.Linux.zip && mkdir trump1 && cp ./TrumpCoin/trumpcoind ./trump1 && cp ./TrumpCoin/trumpcoin-cli ./trump1 && wget https://github.com/trumpcoinsupport/TrumpCoin/releases/latest/download/TrumpCoin.bootstrap.zip && unzip TrumpCoin.bootstrap.zip -d ~/trump1`
 
  
 Configuration Cont.
