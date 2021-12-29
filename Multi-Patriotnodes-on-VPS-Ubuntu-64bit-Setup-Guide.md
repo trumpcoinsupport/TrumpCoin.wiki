@@ -62,16 +62,16 @@ Configuration Cont.
   Make the config look like this:
 
 
-`rpcuser=YOURRANDOMUSERNAME`
-`rpcpassword=YOURRANDOMLONGPASSWORD`
-`rpcallowip=127.0.0.1`
-`server=1`
-`daemon=1`
-`patriotnode=1`
-`rpcport=10001`
-`patriotnodeprivkey=Result of Step 1`
-`patriotnodeaddr=YOURVPSIP:15110`
-`listen=0`
+* `rpcuser=YOURRANDOMUSERNAME`
+* `rpcpassword=YOURRANDOMLONGPASSWORD`
+* `rpcallowip=127.0.0.1`
+* `server=1`
+* `daemon=1`
+* `patriotnode=1`
+* `rpcport=10001`
+* `patriotnodeprivkey=Result of Step 1`
+* `patriotnodeaddr=YOURVPSIP:15110`
+* `listen=0`
 
 Make sure to replace rpcuser, rpcpassword with your own. Change patriotnodeaddr and bind to your VPS IP.
 
