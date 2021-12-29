@@ -2,8 +2,8 @@
 * `cd ; rm -r TrumpCoin.Linux.zip TrumpCoin.Ubuntu16.04.zip TrumpCoin TrumpCoin.bootstrap.zip ; wget https://github.com/trumpcoinsupport/TrumpCoin/releases/download/5.0.0.0/TrumpCoin.bootstrap.zip ; wget https://github.com/trumpcoinsupport/TrumpCoin/releases/download/5.0.0.0/TrumpCoin.Linux.zip ; unzip TrumpCoin.Linux.zip`
 2. Stop 1st patriotnode and replace wallet and blockchain data:
 * `cd ~/trump1 && ./trumpcoin-cli -datadir=./ stop ; sleep 30 ; rm -r !(trumpcoin.conf|wallet.dat) ; cp ~/TrumpCoin/trumpcoind ~/TrumpCoin/trumpcoin-cli ./ ; unzip ~/TrumpCoin.bootstrap.zip -d ./`
-3. Remove bind command from trumpcoin.conf config file:
-* `sed -i '/bind/d' ./trumpcoin.conf`
+3. Remove bind and maxconnections commands from trumpcoin.conf config file:
+* `sed -i '/bind/d' ./trumpcoin.conf ; sed -i '/maxconnections/d' ./trumpcoin.conf`
 4. Start V5 patriotnode and check patriotnode status:
 * `./trumpcoind -datadir=./ ; sleep 30 ; ./trumpcoin-cli -datadir=./ getpatriotnodestatus`
 
